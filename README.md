@@ -1,6 +1,6 @@
 # Abderrahmane Medda
 
-**Licence 1 Mathématiques & Informatique** — [École Supérieure des Sciences et Technologies, Alger](https://esst-sup.com/)
+**Licence 1 Mathématiques & Informatique** — [École Supérieure des Sciences et Technologies (ESST), Alger](https://esst-sup.com/)
 
 Étudiant en informatique, orienté développement web et logiciels libres. Je livre des projets complets :
 interface, documentation, empaquetage et installation réelle sur la machine de l'utilisateur.
