@@ -1,6 +1,6 @@
 # Abderrahmane Medda
 
-**Licence 1 Mathématiques & Informatique — ESST** (École Supérieure des Sciences et de la Technologie)
+**Licence 1 Mathématiques & Informatique** — [École Supérieure des Sciences et Technologies, Alger](https://esst-sup.com/)
 
 Étudiant en informatique, orienté développement web et logiciels libres. Je livre des projets complets :
 interface, documentation, empaquetage et installation réelle sur la machine de l'utilisateur.
@@ -37,7 +37,7 @@ plutôt que suggéré.
 ## Contact
 
 - Questions techniques : ouvrez une issue sur le dépôt concerné, c'est plus lisible qu'un message privé.
-- E-mail : `360858525+abderrahmanemedda-netizen@users.noreply.github.com`
+- E-mail : <abderrahmane.medda@esst-sup.com>
 
 ---
 
